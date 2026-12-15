@@ -1,0 +1,84 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Debug CodexBarWidget",
+            "target": "CodexBarWidget",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug CodexBarWidget"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Release CodexBarWidget",
+            "target": "CodexBarWidget",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release CodexBarWidget"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Debug CodexBarClaudeWatchdog",
+            "target": "CodexBarClaudeWatchdog",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug CodexBarClaudeWatchdog"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Release CodexBarClaudeWatchdog",
+            "target": "CodexBarClaudeWatchdog",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release CodexBarClaudeWatchdog"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Debug CodexBarCLI",
+            "target": "CodexBarCLI",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug CodexBarCLI"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Release CodexBarCLI",
+            "target": "CodexBarCLI",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release CodexBarCLI"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Debug CodexBar",
+            "target": "CodexBar",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug CodexBar"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CodexBar}",
+            "name": "Release CodexBar",
+            "target": "CodexBar",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release CodexBar"
+        }
+    ]
+}
